@@ -1,0 +1,247 @@
+.container {
+  background-color: var(--color-gray-light);
+  padding: 140px 0 80px 0;
+  position: relative;
+  margin-top: 180px;
+}
+
+.newsletterCard {
+  position: absolute;
+  top: -140px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 32px);
+  max-width: 1240px;
+  background-color: var(--color-black);
+  border-radius: 20px;
+  padding: 36px 64px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  z-index: 20;
+}
+
+.newsletterHeading {
+  font-family: var(--font-heading);
+  font-size: 40px;
+  font-weight: 800;
+  color: var(--color-white);
+  line-height: 1.1;
+  max-width: 580px;
+  letter-spacing: -1px;
+}
+
+.newsletterForm {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  max-width: 350px;
+}
+
+.inputWrapper {
+  display: flex;
+  align-items: center;
+  background-color: var(--color-white);
+  border-radius: 62px;
+  padding: 12px 18px;
+  gap: 12px;
+}
+
+.inputIcon {
+  color: var(--color-gray-medium);
+}
+
+.inputField {
+  border: none;
+  background: transparent;
+  width: 100%;
+  font-size: 14px;
+}
+
+.subscribeBtn {
+  background-color: var(--color-white);
+  color: var(--color-black);
+  padding: 12px 24px;
+  border-radius: 62px;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  transition: all var(--transition-fast);
+}
+
+.subscribeBtn:hover {
+  background-color: var(--color-gray-bg);
+  transform: scale(1.02);
+}
+
+.footerContent {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.linksGrid {
+  display: grid;
+  grid-template-columns: 1.5fr repeat(4, 1fr);
+  gap: 40px;
+}
+
+.brandCol {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.logo {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 32px;
+  color: var(--color-black);
+}
+
+.brandDesc {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--color-gray-medium);
+  max-width: 250px;
+}
+
+.socialRow {
+  display: flex;
+  gap: 12px;
+}
+
+.socialIcon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-white);
+  color: var(--color-black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+}
+
+.socialIcon:hover {
+  background-color: var(--color-black);
+  color: var(--color-white);
+  border-color: var(--color-black);
+}
+
+.linksCol {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.colHeading {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: var(--color-black);
+  text-transform: uppercase;
+}
+
+.colList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  list-style: none;
+}
+
+.linkItem {
+  font-size: 14px;
+  color: var(--color-gray-medium);
+  transition: var(--transition-fast);
+}
+
+.linkItem:hover {
+  color: var(--color-black);
+}
+
+.bottomRow {
+  border-top: 1px solid var(--color-border);
+  padding-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.copyright {
+  font-size: 14px;
+  color: var(--color-gray-medium);
+}
+
+.payments {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.payBadge {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 5px;
+  padding: 4px 10px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 991px) {
+  .newsletterCard {
+    padding: 32px;
+    flex-direction: column;
+    text-align: center;
+    gap: 24px;
+  }
+  
+  .newsletterHeading {
+    font-size: 32px;
+  }
+  
+  .newsletterForm {
+    max-width: 100%;
+  }
+  
+  .linksGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+  
+  .brandCol {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 576px) {
+  .container {
+    padding-top: 200px;
+  }
+  
+  .newsletterCard {
+    top: -160px;
+  }
+  
+  .newsletterHeading {
+    font-size: 28px;
+  }
+  
+  .linksGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .brandCol {
+    grid-column: span 1;
+  }
+}

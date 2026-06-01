@@ -1,0 +1,216 @@
+[
+  {
+    "id": 1,
+    "name": "T-shirt with Tape Details",
+    "price": 120,
+    "rating": 4.5,
+    "category": "T-shirts",
+    "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=500&q=80",
+    "description": "This premium cotton t-shirt features tape details along the shoulders and sleeves, designed for a modern streetwear aesthetic.",
+    "colors": ["#1C1D21", "#3E4E50", "#2C3D55"],
+    "sizes": ["Small", "Medium", "Large", "X-Large"],
+    "dressStyle": "Casual",
+    "images": [
+      "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=500&q=80",
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=500&q=80",
+      "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=500&q=80"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Skinny Fit Jeans",
+    "price": 240,
+    "originalPrice": 260,
+    "discount": "-20%",
+    "rating": 3.5,
+    "category": "Jeans",
+    "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=500&q=80",
+    "description": "Crafted from high-stretch denim, these skinny-fit jeans offer maximum comfort while maintaining a sleek, tailored silhouette.",
+    "colors": ["#2B4C7E", "#1E2A38", "#111111"],
+    "sizes": ["Small", "Medium", "Large"],
+    "dressStyle": "Casual",
+    "images": [
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=500&q=80",
+      "https://images.unsplash.com/photo-1481981125579-9fb446f2ebec?w=500&q=80"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Checkered Shirt",
+    "price": 180,
+    "rating": 4.5,
+    "category": "Shirts",
+    "image": "https://images.unsplash.com/photo-1589310243389-96a5483213a8?w=500&q=80",
+    "description": "A timeless classic checkered plaid button-down, made from soft breathable flannel. Perfect for layering or wearing on its own.",
+    "colors": ["#A31D1D", "#2C3D55", "#1C1D21"],
+    "sizes": ["Small", "Medium", "Large", "X-Large"],
+    "dressStyle": "Formal",
+    "images": [
+      "https://images.unsplash.com/photo-1589310243389-96a5483213a8?w=500&q=80"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Sleeve Striped T-shirt",
+    "price": 130,
+    "originalPrice": 160,
+    "discount": "-30%",
+    "rating": 4.5,
+    "category": "T-shirts",
+    "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=500&q=80",
+    "description": "Featuring bold contrasting orange and black colorblocks with sleeve stripes, this graphic tee is a standout wardrobe essential.",
+    "colors": ["#E05315", "#1C1D21", "#3E4E50"],
+    "sizes": ["Small", "Medium", "Large"],
+    "dressStyle": "Casual",
+    "images": [
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=500&q=80"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Vertical Striped Shirt",
+    "price": 212,
+    "originalPrice": 232,
+    "discount": "-20%",
+    "rating": 5.0,
+    "category": "Shirts",
+    "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=500&q=80",
+    "description": "Add refreshing pattern to your warm-weather rotation. This vertical striped shirt features a relaxed structure in high-quality linen blend.",
+    "colors": ["#2E5A44", "#E3DCCB", "#1C1D21"],
+    "sizes": ["Medium", "Large", "X-Large"],
+    "dressStyle": "Formal",
+    "images": [
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=500&q=80"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Courage Graphic T-shirt",
+    "price": 145,
+    "rating": 4.0,
+    "category": "T-shirts",
+    "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=500&q=80",
+    "description": "Showcase your energy in this orange organic-cotton t-shirt printed with a detailed artistic dynamic chest text graphics.",
+    "colors": ["#D97706", "#2563EB", "#1C1D21"],
+    "sizes": ["Small", "Medium", "Large", "X-Large"],
+    "dressStyle": "Casual",
+    "images": [
+      "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=500&q=80"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Loose Fit Bermuda Shorts",
+    "price": 80,
+    "rating": 3.0,
+    "category": "Shorts",
+    "image": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=500&q=80",
+    "description": "Easy, breathable denim knee-length Bermuda shorts with a relaxed high rise and traditional raw frayed cuffs.",
+    "colors": ["#4F709C", "#9DB2BF", "#111111"],
+    "sizes": ["Small", "Medium", "Large"],
+    "dressStyle": "Gym",
+    "images": [
+      "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=500&q=80"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Faded Skinny Jeans",
+    "price": 210,
+    "rating": 4.5,
+    "category": "Jeans",
+    "image": "https://images.unsplash.com/photo-1481981125579-9fb446f2ebec?w=500&q=80",
+    "description": "Classic faded black design jeans offering an effortless sleek rock-and-roll shape with lightweight stretch durability.",
+    "colors": ["#1F2937", "#111827", "#4B5563"],
+    "sizes": ["Medium", "Large", "X-Large"],
+    "dressStyle": "Casual",
+    "images": [
+      "https://images.unsplash.com/photo-1481981125579-9fb446f2ebec?w=500&q=80"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "One Life Graphic T-shirt",
+    "price": 260,
+    "originalPrice": 300,
+    "discount": "-40%",
+    "rating": 4.5,
+    "category": "T-shirts",
+    "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=500&q=80",
+    "description": "This graphic t-shirt which is perfect for any occasion. Crafted from active soft and breathable fabric, it offers superior comfort and style and is part of our signature series.",
+    "colors": ["#4D5A47", "#1E3A2F", "#1F2937"],
+    "sizes": ["Small", "Medium", "Large", "X-Large"],
+    "dressStyle": "Casual",
+    "images": [
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=500&q=80",
+      "https://images.unsplash.com/photo-1562157873-818bc0726f68?w=500&q=80",
+      "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=500&q=80"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Polo with Contrast Trims",
+    "price": 212,
+    "originalPrice": 242,
+    "discount": "-20%",
+    "rating": 4.0,
+    "category": "T-shirts",
+    "image": "https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=500&q=80",
+    "description": "Elevated athletic style polo with contrast tipping along the ribbed flat-knit collar and arm cuffs.",
+    "colors": ["#0284C7", "#F8FAFC", "#1E293B"],
+    "sizes": ["Small", "Medium", "Large"],
+    "dressStyle": "Gym",
+    "images": [
+      "https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=500&q=80"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Gradient Graphic T-shirt",
+    "price": 145,
+    "originalPrice": 242,
+    "discount": "-20%",
+    "rating": 3.5,
+    "category": "T-shirts",
+    "image": "https://images.unsplash.com/photo-1578587018452-892bacefd3f2?w=500&q=80",
+    "description": "Standout tee featuring an abstract neon visual paint spray gradient splash, constructed from smooth premium ring-spun cotton.",
+    "colors": ["#F8FAFC", "#3B82F6", "#EC4899"],
+    "sizes": ["Small", "Medium", "Large", "X-Large"],
+    "dressStyle": "Party",
+    "images": [
+      "https://images.unsplash.com/photo-1578587018452-892bacefd3f2?w=500&q=80"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Polo with Tipping Details",
+    "price": 180,
+    "rating": 4.5,
+    "category": "Shirts",
+    "image": "https://images.unsplash.com/photo-1554568218-0f1715e72254?w=500&q=80",
+    "description": "Sophisticated smart-casual polo tailored nicely using rich pique-mesh knit. Understated sporty styling at its finest.",
+    "colors": ["#881337", "#0F172A", "#FFFFFF"],
+    "sizes": ["Small", "Medium", "Large"],
+    "dressStyle": "Formal",
+    "images": [
+      "https://images.unsplash.com/photo-1554568218-0f1715e72254?w=500&q=80"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Black Striped T-shirt",
+    "price": 120,
+    "originalPrice": 150,
+    "discount": "-30%",
+    "rating": 5.0,
+    "category": "T-shirts",
+    "image": "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=500&q=80",
+    "description": "A classic retro raglan t-shirt featuring thin crisp black horizontal stripes on an off-white cotton fabric base.",
+    "colors": ["#FFFFFF", "#111827", "#9CA3AF"],
+    "sizes": ["Small", "Medium", "Large", "X-Large"],
+    "dressStyle": "Casual",
+    "images": [
+      "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=500&q=80"
+    ]
+  }
+]

@@ -1,0 +1,201 @@
+.heroSection {
+  background-color: var(--color-gray-bg);
+  overflow: hidden;
+  position: relative;
+}
+
+.heroContent {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 16px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: stretch;
+  gap: 20px;
+}
+
+.leftCol {
+  padding: 80px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.title {
+  font-size: 64px;
+  line-height: 1.05;
+  font-weight: 800;
+  color: var(--color-black);
+  margin-bottom: 32px;
+  letter-spacing: -2px;
+}
+
+.subtitle {
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--color-gray-medium);
+  margin-bottom: 40px;
+  max-width: 540px;
+}
+
+.ctaBtn {
+  background-color: var(--color-black);
+  color: var(--color-white);
+  padding: 16px 54px;
+  border-radius: 62px;
+  font-size: 16px;
+  font-weight: 500;
+  width: fit-content;
+  transition: all var(--transition-fast);
+  margin-bottom: 48px;
+  text-align: center;
+}
+
+.ctaBtn:hover {
+  background-color: var(--color-gray-dark);
+  transform: translateY(-2px);
+}
+
+.statsGrid {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.statItem {
+  display: flex;
+  flex-direction: column;
+}
+
+.statValue {
+  font-size: 40px;
+  font-weight: 700;
+  color: var(--color-black);
+  line-height: 1.1;
+}
+
+.statLabel {
+  font-size: 15px;
+  color: var(--color-gray-medium);
+  margin-top: 4px;
+}
+
+.statSeparator {
+  width: 1px;
+  background-color: rgba(0,0,0,0.1);
+  align-self: stretch;
+}
+
+.rightCol {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+}
+
+.imageContainer {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.heroImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
+
+/* Star/Sparkle icons layering */
+.sparkleLarge {
+  position: absolute;
+  top: 15%;
+  right: 10%;
+  animation: floatLarge 4s ease-in-out infinite alternate;
+}
+
+.sparkleSmall {
+  position: absolute;
+  top: 45%;
+  left: 10%;
+  animation: floatSmall 3s ease-in-out infinite alternate;
+}
+
+@keyframes floatLarge {
+  from { transform: translateY(0) scale(1); }
+  to { transform: translateY(-15px) scale(1.1); }
+}
+
+@keyframes floatSmall {
+  from { transform: translateY(0) scale(1); }
+  to { transform: translateY(10px) scale(0.9); }
+}
+
+/* Media Queries for responsive hero */
+@media (max-width: 991px) {
+  .heroContent {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .leftCol {
+    padding: 48px 0;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .title {
+    font-size: 48px;
+  }
+  
+  .statsGrid {
+    justify-content: center;
+    gap: 24px;
+  }
+  
+  .statSeparator {
+    display: none;
+  }
+  
+  .rightCol {
+    height: 400px;
+  }
+  
+  .imageContainer {
+    min-height: 400px;
+  }
+}
+
+@media (max-width: 576px) {
+  .title {
+    font-size: 36px;
+    letter-spacing: -1px;
+  }
+  
+  .ctaBtn {
+    width: 100%;
+  }
+  
+  .statsGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  
+  .statItem:last-child {
+    grid-column: span 2;
+    align-items: center;
+  }
+  
+  .statValue {
+    font-size: 32px;
+  }
+  
+  .statLabel {
+    font-size: 12px;
+  }
+}

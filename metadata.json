@@ -1,0 +1,6 @@
+{
+  "name": "Shop.co",
+  "description": "A premium clothing e-commerce app replica with interactive brand slides, product carousels, responsive details, custom search, category filtering, and a cart system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

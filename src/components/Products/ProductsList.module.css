@@ -1,0 +1,130 @@
+.section {
+  max-width: 1240px;
+  margin: 72px auto;
+  padding: 0 16px;
+  text-align: center;
+}
+
+.title {
+  font-size: 40px;
+  font-weight: 800;
+  color: var(--color-black);
+  margin-bottom: 55px;
+  letter-spacing: -1px;
+}
+
+/* Slider / carousel container */
+.sliderOuter {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 36px;
+}
+
+.sliderTrack {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  padding: 10px 4px;
+}
+
+/* Hide scrollbar completely but retain functional scroll */
+.sliderTrack::-webkit-scrollbar {
+  display: none;
+}
+.sliderTrack {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+.cardItem {
+  flex: 0 0 calc(25% - 15px);
+  min-width: 270px;
+  scroll-snap-align: start;
+}
+
+.navButton {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-black);
+  cursor: pointer;
+  z-index: 10;
+  transition: var(--transition-fast);
+}
+
+.navButton:hover {
+  background-color: var(--color-black);
+  color: var(--color-white);
+}
+
+.prevButton {
+  left: 10px;
+}
+
+.nextButton {
+  right: 10px;
+}
+
+.viewAllBtn {
+  border: 1px solid var(--color-border);
+  border-radius: 62px;
+  padding: 16px 80px;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--color-black);
+  display: inline-block;
+  transition: all var(--transition-fast);
+  margin-top: 16px;
+}
+
+.viewAllBtn:hover {
+  background-color: var(--color-black);
+  color: var(--color-white);
+  transform: translateY(-2px);
+}
+
+.divider {
+  max-width: 1200px;
+  height: 1px;
+  background-color: var(--color-border);
+  margin: 64px auto;
+}
+
+@media (max-width: 1024px) {
+  .cardItem {
+    flex: 0 0 calc(33.333% - 14px);
+  }
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 32px;
+    margin-bottom: 32px;
+  }
+  
+  .cardItem {
+    flex: 0 0 calc(50% - 10px);
+  }
+}
+
+@media (max-width: 480px) {
+  .cardItem {
+    flex: 0 0 85%;
+  }
+  
+  .viewAllBtn {
+    width: 100%;
+    padding: 16px 20px;
+  }
+}
